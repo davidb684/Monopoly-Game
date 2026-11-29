@@ -128,7 +128,7 @@ void Game::playerChoice(Player& player)
 
                 cin >> choice;
 
-                if (choice < '1' || choice > '7')
+                if (choice < '1' || choice > '6')
                 {
                     throw invalid_argument("Please enter a valid option.");
                 }
@@ -161,11 +161,11 @@ void Game::playerChoice(Player& player)
             case '6':
                 viewProperties(player);
                 break;
-            
+            /*
             case '7':
                 giveBrown(player);
                 break;
-            
+            */
             
         }
     }
@@ -1651,7 +1651,7 @@ void Game::declareBankruptcy(Player& player, Player& playerOwed)
     cout << player.getName() << " is out of the game." << endl;
 }
 
-
+/*
 void Game::giveBrown(Player& player)
 {
     player.addProperty(1);
@@ -1659,3 +1659,4 @@ void Game::giveBrown(Player& player)
     player.addProperty(3);
     gamep.getPropertyByPos(3).setOwner(player.getTurn());
 }
+*/
